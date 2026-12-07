@@ -400,7 +400,13 @@ if "last_result" in st.session_state:
 
 
 st.divider()
-
+st.info(
+    "Privacy Notice: This is a demonstration prototype. "
+    "If you use the microphone, your spoken question may be "
+    "sent to Google's speech-recognition service for transcription. "
+    "Please do not share passwords, bank details, or other sensitive "
+    "personal information. You may type your question instead."
+)
 st.caption(
     "Greenfield University | Bursary Helpdesk Prototype"
 )
