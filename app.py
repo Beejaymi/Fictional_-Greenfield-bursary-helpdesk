@@ -5,7 +5,7 @@ from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 
 # Configuration
-CSV_FILE = "/content/drive/MyDrive/Greenfield_Bursary_Helpdesk/Bursary_Bilingual_FAQ_Knowledge_Base.csv"
+CSV_FILE = "Bursary_Bilingual_FAQ_Knowledge_Base.csv"
 MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
 st.set_page_config(
