@@ -1,5 +1,6 @@
 
 import streamlit as st
+from streamlit_mic_recorder import speech_to_text
 import pandas as pd
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
@@ -327,7 +328,16 @@ else:
 
 
 # Student question
-user_question = st.text_input(question_label)
+spoken_question = speech_to_text(
+    language="en",
+    start_prompt="🎤 Start speaking",
+    stop_prompt="⏹️ Stop recording",
+    key="speech_input"
+)
+if spoken_question:
+    st.session_state["user_question"] = spoken_question
+
+user_question = st.text_input(question_label, key="user_question")
 
 
 # Process student question
