@@ -327,17 +327,24 @@ else:
     button_label = "Send Question"
 
 
+
 # Student question
+
 spoken_question = speech_to_text(
     language="en",
     start_prompt="🎤 Start speaking",
     stop_prompt="⏹️ Stop recording",
     key="speech_input"
 )
-if spoken_question:
+
+if spoken_question and spoken_question.strip():
     st.session_state["user_question"] = spoken_question
 
-user_question = st.text_input(question_label, key="user_question")
+user_question = st.text_input(
+    question_label,
+    key="user_question"
+)
+
 
 
 # Process student question
