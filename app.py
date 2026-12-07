@@ -400,15 +400,25 @@ if "last_result" in st.session_state:
 
 
 st.divider()
-st.markdown("### 🔒 Privacy and Data Protection")
-
-st.warning(
-    "This is a demonstration prototype. When you use the microphone, "
-    "your spoken question may be sent to Google's speech-recognition "
-    "service for transcription. Please do not share passwords, bank "
-    "details, or other sensitive personal information. You can type "
-    "your question instead."
-)
+st.markdown("""
+<div style="
+    background-color: #FFFFFF;
+    color: #24364B;
+    border: 2px solid #B8C9D9;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 15px;
+">
+    <h3 style="color: #24364B;">🔒 Privacy and Data Protection</h3>
+    <p style="color: #24364B; font-size: 16px; line-height: 1.6;">
+        This is a demonstration prototype. When you use the microphone,
+        your spoken question may be sent to Google's speech-recognition
+        service for transcription. Please do not share passwords, bank
+        details, or other sensitive personal information. You can type
+        your question instead.
+    </p>
+</div>
+""", unsafe_allow_html=True)
 st.caption(
     "Greenfield University | Bursary Helpdesk Prototype"
 )
